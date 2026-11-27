@@ -4,6 +4,7 @@
 title = خریدیار
 package.name = kharidyar
 package.domain = com.mahdild
+p4a.branch = develop
 source.dir = .
 source.include_exts = py,ttf,json
 source.include_patterns = *.py,*.ttf,*.json
@@ -25,4 +26,4 @@ android.permissions =
 
 log_level = 2
 warn_on_root = 1
-p4a.branch = develop
+
